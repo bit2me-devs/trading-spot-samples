@@ -2,16 +2,20 @@
 
 ## Prerequisites
 
-Generate a new API Key from yout [Bit2Me account](https://account.bit2me.com/api-keys). Once the new key is generated, you must copy the value of the key and the secret to the local environment file `.env`:
+The samples read their configuration from a local `.env` file, which is not in the repository. Create it from the template [`.env.example`](/.env.example):
+
+```sh
+cp .env.example .env
+```
+
+Then generate a new API Key from your [Bit2Me account](https://account.bit2me.com/api-keys) and copy the key and the secret to your `.env`:
 
 ```
-BIT2ME_SERVER=https://gateway.bit2me.com
-BIT2ME_WS_SERVER=wss://ws.bit2me.com/v1/trading
-
-### Generate a new API Key from yout Bit2Me account: https://account.bit2me.com/api-keys
 BIT2ME_API_KEY="HERE_YOUR_API_KEY"
 BIT2ME_API_SECRET="HERE_YOUR_SECRET"
 ```
+
+The `.env` file is ignored by git, so your credentials stay on your computer. Never write them in `.env.example`, which is committed.
 
 > Important Note: Do not reveal your `API Key` and `secret` to anyone. They are as important as your password.
 
