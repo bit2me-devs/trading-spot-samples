@@ -6,7 +6,7 @@ const main = async () => {
   try {
     const symbol = 'BTC/EUR';
     const interval = '5'; // Each interval aggregates values from 5 minutes
-    const startTime = Date.now() - 60 * 60; // 1 hour ago
+    const startTime = Date.now() - 60 * 60 * 1000; // 1 hour ago
     const endTime = Date.now();
     const limit = 10; // 10 intervals
 

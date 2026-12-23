@@ -12,13 +12,13 @@ Subscribe to executions.
 ```
     {
         "event": "my-orders",
-        "symbol": "B2M/USDT",
+        "symbol": "B2M/EUR",
         "data": {
             "id": "51002851-2f76-4c10-9b4c-bcc131f27b1d",
             "timestamp": 1666006194005,
             "datetime": "2022-10-17T09:12:07.844Z",
             "side": "buy",
-            "symbol": "B2M/USDT",
+            "symbol": "B2M/EUR",
             "price": 1.4,
             "stopPrice": 0,
             "amount": 1000,
@@ -32,12 +32,12 @@ Subscribe to executions.
 
     {
         "event": "my-trades",
-        "symbol": "B2M/USDT",
+        "symbol": "B2M/EUR",
         "data": {
             "id": "9adb20ae-f673-49a4-b232-75442e3af617",
             "timestamp": 1665997927993,
             "datetime": "2022-10-17T09:12:07.993Z",
-            "symbol": "B2M/USDT",
+            "symbol": "B2M/EUR",
             "order": "51002851-2f76-4c10-9b4c-bcc131f27b1d",
             "side": "sell",
             "price": 0.014,
@@ -53,13 +53,13 @@ Subscribe to executions.
 
     {
         "event": "my-orders",
-        "symbol": "B2M/USDT",
+        "symbol": "B2M/EUR",
         "data": {
             "id": "51002851-2f76-4c10-9b4c-bcc131f27b1d",
             "timestamp": 1666006194005,
             "datetime": "2022-10-17T09:12:07.993Z",
             "side": "buy",
-            "symbol": "B2M/USDT",
+            "symbol": "B2M/EUR",
             "price": 1,
             "stopPrice": 0,
             "amount": 1000,

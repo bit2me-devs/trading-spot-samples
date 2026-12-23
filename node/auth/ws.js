@@ -21,9 +21,14 @@ const getAuthToken = async () => {
     headers: {
       'Content-type': 'application/json',
       ...authHeaders
-    }
+    },
+    body: JSON.stringify({})
   });
-  return (await response.json()).accessToken;
+  const payload = await response.json();
+  if (!payload.accessToken?.token)
+    throw new Error(`Could not obtain the WebSocket token (${response.status}): ${JSON.stringify(payload)}`);
+
+  return payload.accessToken;
 };
 
 module.exports = {

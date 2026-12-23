@@ -16,12 +16,12 @@ Place a new order.
 
 {
   "event": "added-order",
-  "symbol": "B2M/USDT",
+  "symbol": "B2M/EUR",
   "data": {
     "id": "e4145749-8c65-4aee-89f8-a622ecb59981",
     "userId": "2bf436fc-43e6-459a-b647-6b446f72ad96",
     "side": "buy",
-    "symbol": "B2M/USDT",
+    "symbol": "B2M/EUR",
     "price": 0.001,
     "orderAmount": 1000,
     "filledAmount": 0,

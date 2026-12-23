@@ -10,7 +10,7 @@ const main = async () => {
     const body = {
       side: 'buy',
       symbol: 'B2M/EUR',
-      price: '0.08001',
+      price: '0.001',
       amount: '1000',
       orderType: 'limit'
     };

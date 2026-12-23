@@ -12,13 +12,13 @@ Subscribe to my orders.
 ```
 {
     "event": "my-orders",
-    "symbol": "B2M/USDT",
+    "symbol": "B2M/EUR",
     "data": {
         "id": "51002851-2f76-4c10-9b4c-bcc131f27b1d",
         "timestamp": 1666006194005,
         "datetime": "2022-10-17T11:29:54.005Z",
         "side": "buy",
-        "symbol": "B2M/USDT",
+        "symbol": "B2M/EUR",
         "price": 1,
         "stopPrice": 0,
         "amount": 1000,

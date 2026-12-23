@@ -12,7 +12,7 @@ const main = async () => {
 
       const message = {
         "event":"subscribe",
-        "symbol":"B2M/USDT", // Optional
+        "symbol":"B2M/EUR", // Optional
         "subscription":{"name":"my-trades"}
     };
       wsClient.send(JSON.stringify(message));

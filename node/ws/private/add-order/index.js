@@ -12,7 +12,7 @@ const main = async () => {
 
       const message = {
         "event": "add-order",
-        "symbol": "B2M/USDT",
+        "symbol": "B2M/EUR",
         "side": "buy",
         "type": "limit",
         "price": "0.001",

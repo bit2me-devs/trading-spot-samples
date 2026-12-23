@@ -12,12 +12,12 @@ Subscribe to my trades.
 ```
 {
     "event": "my-trades",
-    "symbol": "B2M/USDT",
+    "symbol": "B2M/EUR",
     "data": {
         "id": "9adb20ae-f673-49a4-b232-75442e3af617",
         "timestamp": 1665997927993,
         "datetime": "2022-10-17T09:12:07.993Z",
-        "symbol": "B2M/USDT",
+        "symbol": "B2M/EUR",
         "order": "69d3df53-9248-430c-9850-d72ff1f0befa",
         "side": "sell",
         "price": 0.014,

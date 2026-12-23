@@ -6,7 +6,8 @@ const getRestAuthHeaders = (apiKey, secret, path, body) => {
   const signature = getMessageSignature(messageToSign, secret);
 
   return {
-    'Accept-Encoding': 'gzip, deflate, br, zstd',
+    // Node's built-in fetch does not decode zstd; the body becomes unreadable.
+    'Accept-Encoding': 'gzip, deflate, br',
     'x-api-key': apiKey,
     'api-signature': signature,
     'x-nonce': nonce
